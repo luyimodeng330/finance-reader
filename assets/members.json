@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01 10:32",
-  "count": 56,
+  "generated": "2026-12-02 16:40",
+  "count": 57,
   "members": [
     {
       "email": "demo@vip.com",
@@ -393,6 +393,13 @@
       "order": "XHS_20261201",
       "product": "资本认知",
       "expire": "2027-12-02"
+    },
+    {
+      "email": "lottiechen99@gmail.com",
+      "name": "chen yy",
+      "order": "XHS_20261202",
+      "product": "资本认知",
+      "expire": "2027-12-03"
     }
   ]
 }
