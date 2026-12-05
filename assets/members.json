@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04 10:20",
-  "count": 59,
+  "generated": "2026-12-05 22:25",
+  "count": 60,
   "members": [
     {
       "email": "demo@vip.com",
@@ -414,6 +414,13 @@
       "order": "XHS_20261204",
       "product": "资本认知",
       "expire": "2027-12-05"
+    },
+    {
+      "email": "1240243897@qq.com",
+      "name": "芒果丸子",
+      "order": "XHS_20261205",
+      "product": "资本认知",
+      "expire": "2027-12-06"
     }
   ]
 }
