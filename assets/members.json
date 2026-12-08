@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07 11:26",
-  "count": 61,
+  "generated": "2026-12-08 09:38",
+  "count": 62,
   "members": [
     {
       "email": "demo@vip.com",
@@ -425,9 +425,16 @@
     {
       "email": "18911159612@163.com",
       "name": "Zz",
-      "order": "XHS_20261205",
+      "order": "XHS_20261207",
       "product": "资本认知",
       "expire": "2027-12-08"
+    },
+    {
+      "email": "934848665@qq.com",
+      "name": "叮当铲屎官",
+      "order": "XHS_20261208",
+      "product": "资本认知",
+      "expire": "2027-12-09"
     }
   ]
 }
