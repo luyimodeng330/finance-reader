@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17 22:28",
-  "count": 73,
+  "generated": "2026-12-18 10:44",
+  "count": 74,
   "members": [
     {
       "email": "demo@vip.com",
@@ -512,6 +512,13 @@
       "order": "XHS_20261217",
       "product": "资本认知",
       "expire": "2027-12-18"
+    },
+    {
+      "email": "2603617144@qq.com",
+      "name": "丫丫是个摄影师",
+      "order": "XHS_20261218",
+      "product": "资本认知",
+      "expire": "2027-12-19"
     }
   ]
 }
