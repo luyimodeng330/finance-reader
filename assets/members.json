@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20 22:12",
-  "count": 75,
+  "generated": "2026-12-20 22:49",
+  "count": 76,
   "members": [
     {
       "email": "demo@vip.com",
@@ -523,6 +523,13 @@
     {
       "email": "502194256@qq.com",
       "name": "叶紫嫣",
+      "order": "XHS_20261220",
+      "product": "资本认知",
+      "expire": "2027-12-21"
+    },
+    {
+      "email": "984009800@qq.com",
+      "name": "笙",
       "order": "XHS_20261220",
       "product": "资本认知",
       "expire": "2027-12-21"
