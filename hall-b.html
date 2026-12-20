@@ -8,6 +8,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+<!-- nopro-protect-v1 -->
+<style>
+html,body{-webkit-user-select:none;user-select:none;}
+input,textarea{-webkit-user-select:auto;user-select:auto;}
+@media print{
+  body *{visibility:hidden!important;}
+  body::after{content:"鲁一摩灯AI新财富 · 会员专享内容 · 请勿打印传播";visibility:visible;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:26px;color:#b09898;letter-spacing:.1em;white-space:nowrap;}
+}
+</style>
+<script>
+(function(){
+  var inField=function(e){var t=e.target;return t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable);};
+  var stop=function(e){if(!inField(e)){e.preventDefault();}};
+  document.addEventListener('contextmenu',stop);
+  document.addEventListener('copy',stop);
+  document.addEventListener('cut',stop);
+  document.addEventListener('dragstart',stop);
+  document.addEventListener('keydown',function(e){
+    if(inField(e))return;
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&['c','x','a','s','u','p'].indexOf(k)>-1){e.preventDefault();}
+    if(k==='f12'){e.preventDefault();}
+  });
+})();
+</script>
 </head>
 <body>
 <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深色 / 浅色视图"><span class="tt-icon"></span></button>

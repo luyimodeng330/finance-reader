@@ -104,6 +104,31 @@ th{color:var(--wine);font-weight:700;letter-spacing:.04em;border-bottom:2px soli
   padding:14px 16px;background:rgba(51,43,43,.03);}
 
 </style>
+<!-- nopro-protect-v1 -->
+<style>
+html,body{-webkit-user-select:none;user-select:none;}
+input,textarea{-webkit-user-select:auto;user-select:auto;}
+@media print{
+  body *{visibility:hidden!important;}
+  body::after{content:"鲁一摩灯AI新财富 · 会员专享内容 · 请勿打印传播";visibility:visible;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:26px;color:#b09898;letter-spacing:.1em;white-space:nowrap;}
+}
+</style>
+<script>
+(function(){
+  var inField=function(e){var t=e.target;return t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable);};
+  var stop=function(e){if(!inField(e)){e.preventDefault();}};
+  document.addEventListener('contextmenu',stop);
+  document.addEventListener('copy',stop);
+  document.addEventListener('cut',stop);
+  document.addEventListener('dragstart',stop);
+  document.addEventListener('keydown',function(e){
+    if(inField(e))return;
+    var k=(e.key||'').toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&['c','x','a','s','u','p'].indexOf(k)>-1){e.preventDefault();}
+    if(k==='f12'){e.preventDefault();}
+  });
+})();
+</script>
 </head>
 <body>
 <div class="disclaimer">本篇内容不构成投资建议或专业意见，仅提供知识框架与判断思路，具体决策请咨询持牌专业人士。</div>
