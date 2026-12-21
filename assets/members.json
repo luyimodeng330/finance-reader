@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21 21:30",
-  "count": 77,
+  "generated": "2026-12-21 23:34 (流程联调：新增测试会员)",
+  "count": 78,
   "members": [
     {
       "email": "demo@vip.com",
@@ -538,6 +538,13 @@
       "email": "563719810@qq.com",
       "name": "momo",
       "order": "XHS_20261221",
+      "product": "资本认知",
+      "expire": "2027-12-22"
+    },
+    {
+      "email": "1234567@123.com",
+      "name": "测试1221",
+      "order": "1221测试",
       "product": "资本认知",
       "expire": "2027-12-22"
     }
