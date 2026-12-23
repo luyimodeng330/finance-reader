@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23 11:09",
-  "count": 78,
+  "generated": "2026-12-23 11:43",
+  "count": 79,
   "members": [
     {
       "email": "demo@vip.com",
@@ -544,6 +544,13 @@
     {
       "email": "hjy15114168662@163.com",
       "name": "小源子",
+      "order": "XHS_20261223",
+      "product": "资本认知",
+      "expire": "2027-12-24"
+    },
+    {
+      "email": "1207047991@qq.com",
+      "name": "霸天啊",
       "order": "XHS_20261223",
       "product": "资本认知",
       "expire": "2027-12-24"
