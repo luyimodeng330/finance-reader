@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23 11:43",
-  "count": 79,
+  "generated": "2026-12-25 14:22",
+  "count": 80,
   "members": [
     {
       "email": "demo@vip.com",
@@ -554,6 +554,13 @@
       "order": "XHS_20261223",
       "product": "资本认知",
       "expire": "2027-12-24"
+    },
+    {
+      "email": "635613601@qq.com",
+      "name": "Miss 謎",
+      "order": "XHS_20261225",
+      "product": "资本认知",
+      "expire": "2027-12-26"
     }
   ]
 }
